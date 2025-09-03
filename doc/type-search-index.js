@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"edu.iuh.it.cs","l":"Rectangle"},{"p":"edu.iuh.it.cs","l":"TestRectangle"}];updateSearchResults();
